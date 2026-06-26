@@ -1,0 +1,10 @@
+Judge,0.311
+Ohtani,0.302
+Freeman,0.289
+Betts,0.295
+Harper,0.287
+Seager,0.301
+Ramirez,0.282
+Witt,0.314
+Alonso,0.271
+Tucker,0.298
